@@ -1,2 +1,2 @@
-# gcode-quiz
-NC加工概論学習クイズ
+# kikaikako
+機械加工学習クイズ
